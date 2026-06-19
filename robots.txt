@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andrespage2147.github.io/website-mksports-com/sitemap.xml

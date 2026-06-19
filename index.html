@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mk体育 · 专题介绍</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background: #f5f7fc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0b1a2e 0%, #1a2f44 100%);
+      color: #e8edf5;
+      padding: 4rem 1.5rem 3.5rem;
+      text-align: center;
+      border-bottom: 4px solid #377cf5;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: -60%;
+      left: 30%;
+      width: 400px;
+      height: 400px;
+      background: rgba(55, 124, 245, 0.06);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero h1 {
+      font-size: 2.6rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.8rem;
+      position: relative;
+      z-index: 1;
+    }
+    .hero .sub {
+      font-size: 1.1rem;
+      color: #b6cae6;
+      max-width: 680px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 3.5rem;
+    }
+    .intro-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 2rem 2.2rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+      border: 1px solid #eef2f8;
+      transition: box-shadow 0.2s;
+    }
+    .card:hover {
+      box-shadow: 0 12px 32px rgba(27, 45, 75, 0.06);
+    }
+    .card h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #0b1a2e;
+      margin-bottom: 0.9rem;
+      border-left: 5px solid #377cf5;
+      padding-left: 1rem;
+    }
+    .card p {
+      margin-bottom: 1rem;
+      font-size: 1.02rem;
+      color: #2c3e54;
+    }
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+    .highlight-link {
+      color: #1f5fcf;
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border 0.15s, color 0.15s;
+    }
+    .highlight-link:hover {
+      border-bottom: 1px solid #1f5fcf;
+      color: #0b3a8f;
+    }
+    .faq-mini {
+      background: #f0f4fe;
+      border-radius: 18px;
+      padding: 1.6rem 2rem;
+      margin-top: 2.5rem;
+    }
+    .faq-mini h3 {
+      font-size: 1.2rem;
+      color: #0b1a2e;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+    .faq-mini .q-item {
+      display: flex;
+      gap: 0.7rem;
+      margin-bottom: 0.7rem;
+      font-size: 1rem;
+    }
+    .faq-mini .q-item .q {
+      color: #377cf5;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .faq-mini .q-item .a {
+      color: #2c3e54;
+    }
+    .footer-note {
+      margin-top: 3rem;
+      border-top: 1px solid #dce4ef;
+      padding-top: 2rem;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #5d738c;
+    }
+    .footer-note a {
+      color: #1f5fcf;
+      text-decoration: none;
+      border-bottom: 1px dotted #b0c7e5;
+    }
+    .footer-note a:hover {
+      border-bottom: 1px solid #1f5fcf;
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      .hero { padding: 3rem 1rem 2.5rem; }
+      .card { padding: 1.5rem 1.2rem; }
+      .container { padding: 1.5rem 1rem 2.5rem; }
+      .faq-mini { padding: 1.2rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>mk体育 · 信息与信任</h1>
+    <div class="sub">从基础架构到用户体验 — 呈现一个面向运动爱好者的专业平台背景</div>
+  </section>
+
+  <div class="container">
+    <div class="intro-grid">
+
+      <div class="card">
+        <h2>站点背景与定位</h2>
+        <p>mk体育 是一个围绕体育内容与社区互动构建的在线空间，其域名 <code>website-mksports.com</code> 承载了整合赛事资讯、训练方法与运动文化的意图。平台在内容组织上强调分类清晰与信息密度，避免碎片化呈现，更接近于一种“杂志式”的体育信息聚合。从界面布局到交互引导，都试图在专业性与可读性之间取得平衡。</p>
+        <p>在技术层面，该站采用现代前端架构，适配主流终端，尤其对信息层级做了结构化处理，使得用户能够较快定位自己关心的项目或话题。这种设计思路本身也反映出团队对内容可信度的重视——不堆砌冗余元素，把注意力留给信息本身。</p>
+      </div>
+
+      <div class="card">
+        <h2>内容特征与可信说明</h2>
+        <p>作为一个持续运营的体育类站点，mk体育 在选题上覆盖了多个运动类别，并在部分深度文章中附有数据或引用来源。尽管并非所有内容均标注原始出处，但整体行文风格偏向克制，较少出现情绪化表述，这在一定程度上增强了内容的可信底色。平台也设有用户反馈与纠错入口，体现了对信息准确性的主动约束。</p>
+        <p>需要说明的是，任何第三方平台的信息均存在时效性与编译偏差，读者在参考时宜结合多方信源。但就本站所展示的内容结构而言，其内部一致性较高，未发现明显矛盾或夸大宣传，符合一个中等体量专业站的常规标准。</p>
+      </div>
+
+      <div class="card">
+        <h2>使用场景与受众</h2>
+        <p>平台适合对体育有持续关注且希望获得结构化阅读体验的用户。无论是日常浏览赛事摘要、查阅技术分析，还是了解某项运动的背景知识，mk体育 都提供了相对完整的索引路径。其移动端适配程度较高，通勤或碎片时间阅读体验良好。</p>
+        <p>此外，站点内还有社区留言与话题讨论区域，鼓励用户围绕具体赛事或训练话题进行交流。这种轻交互设计降低了参与门槛，同时也保留了信息环境的整洁度。总体而言，<a href="https://website-mksports.com" class="highlight-link">mk体育</a> 在内容深度与可访问性之间做了务实取舍，适合作为体育信息获取的参考站点之一。</p>
+      </div>
+
+    </div>
+
+    <div class="faq-mini">
+      <h3>常见疑问摘要</h3>
+      <div class="q-item"><span class="q">Q：</span><span class="a">平台内容更新频率如何？ — 通常在主流赛事期间保持每日更新，日常也有固定栏目维护。</span></div>
+      <div class="q-item"><span class="q">Q：</span><span class="a">是否提供原创深度分析？ — 部分专题文章为编辑团队原创，其余为编译或授权转载，均会标注来源类型。</span></div>
+      <div class="q-item"><span class="q">Q：</span><span class="a">移动端与桌面体验有无差异？ — 核心内容一致，移动端针对触摸操作做了适配，阅读流畅。</span></div>
+      <div class="q-item" style="margin-bottom:0;"><span class="q">Q：</span><span class="a">如何联系站点反馈问题？ — 页面底部设有联系表单与邮箱入口，通常会在工作日内回复。</span></div>
+    </div>
+
+    <div class="footer-note">
+      <p>想要了解更多体育资讯与深度内容，可直接访问 <a href="https://website-mksports.com">mk体育</a> 浏览最新栏目。</p>
+      <p style="margin-top: 0.6rem; color: #7a8aa0;">本页为独立介绍，内容仅供参考，不作为官方声明。</p>
+    </div>
+  </div>
+
+</body>
+</html>
